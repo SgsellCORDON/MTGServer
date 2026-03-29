@@ -1,0 +1,21 @@
+[27/03/2026 09:51:39] Erreur lors du chargement des fichiers JSON : Could not find file 'C:\Users\kiosk.ribhonfleur\Documents\MTG_SERVER_HERMES\MTG_SERVER\bin\Debug\net10.0\tokens_MTG.json'.
+[27/03/2026 09:52:54] Serveur demarre, en attente de connexions sur le port 49900...
+[27/03/2026 09:54:19] Serveur demarre, en attente de connexions sur le port 49900...
+[27/03/2026 09:54:58] Client 0 est connecte depuis 127.0.0.1:61788
+[27/03/2026 09:55:37] Commande reçue de Client 0_ : ���� ����'������
+[27/03/2026 09:55:37] Commande envoyée au Client 0_ : Commande inconnue
+[27/03/2026 09:56:06] Commande reçue de Client 0_ : 
+[27/03/2026 09:58:52] Commande reçue de Client 0_ : 
+[27/03/2026 09:58:53] Commande reçue de Client 0_ : 
+[27/03/2026 09:58:53] Commande reçue de Client 0_ : 
+[27/03/2026 09:58:53] Commande reçue de Client 0_ : dgdfg
+[27/03/2026 09:58:53] Commande envoyée au Client 0_ : Commande inconnue
+[27/03/2026 09:58:53] Commande reçue de Client 0_ : dgdf
+[27/03/2026 09:58:53] Commande envoyée au Client 0_ : Commande inconnue
+[27/03/2026 09:58:59] Commande reçue de Client 0_ : 
+[27/03/2026 09:59:42] Commande reçue de Client 0_ : fsdfsdf
+[27/03/2026 09:59:42] Commande envoyée au Client 0_ : Commande inconnue
+[27/03/2026 09:59:51] Commande reçue de Client 0_ : initialise
+[27/03/2026 09:59:51] Erreur avec Client 0 () : Object reference not set to an instance of an object.
+[27/03/2026 09:59:51] Client 0_ est deconnecte.
+[27/03/2026 15:38:56] Serveur demarre, en attente de connexions sur le port 49900...

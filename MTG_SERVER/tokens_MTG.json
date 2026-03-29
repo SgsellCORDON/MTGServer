@@ -1,0 +1,23 @@
+{
+  "mode_mesure":"mode_mesure",
+  "identification": "identification",
+  "setvolt": "setvolt",
+  "setcurrentdc": "setcurrentdc",
+  "setcurrent": "setcurrent",
+  "readvolt": "readvolt",
+  "readcurrent": "readcurrent",
+  "set_high_volt":"set_high_volt",
+  "set_high_curr":"set_high_curr",
+  "read_max_volt":"read_max_volt",
+  "read_min_volt":"read_min_volt",
+  "read_max_curr":"read_max_curr",
+  "read_min_curr":"read_min_curr",
+  "outputon": "outputon",
+  "outputoff": "outputoff",
+  "readohms": "readohms",
+  "readcap": "readcap",
+  "read_discharg":"read_discharg",
+  "setohms":"setohms",
+  "setfreq":"setfreq",
+  "diode_test":"diode_test"
+}

@@ -1,0 +1,24 @@
+[24/03/2026 15:21:54] Erreur lors du chargement des fichiers JSON : Could not find file 'C:\Users\kiosk.ribhonfleur\Documents\MTG_SERVER_HERMES\MTG_SERVER\bin\Debug\net9.0\tokens_MTG.json'.
+[24/03/2026 15:22:43] Erreur lors du chargement des fichiers JSON : Could not find file 'C:\Users\kiosk.ribhonfleur\Documents\MTG_SERVER_HERMES\MTG_SERVER\bin\Debug\net9.0\tokens_MTG.json'.
+[24/03/2026 15:23:42] Erreur lors du chargement des fichiers JSON : Could not find file 'C:\Users\kiosk.ribhonfleur\Documents\MTG_SERVER_HERMES\MTG_SERVER\bin\Debug\net9.0\tokens_MTG.json'.
+[24/03/2026 15:25:59] Serveur demarre, en attente de connexions sur le port 49900...
+[24/03/2026 15:26:51] Client 0 est connecte depuis 127.0.0.1:65141
+[24/03/2026 15:26:54] Commande reçue de Client 0_ : ���� ����'������s
+[24/03/2026 15:26:54] Commande envoyée au Client 0_ : Commande inconnue
+[24/03/2026 15:26:56] Commande reçue de Client 0_ : qsdqd
+[24/03/2026 15:26:56] Commande envoyée au Client 0_ : Commande inconnue
+[24/03/2026 15:27:11] Commande reçue de Client 0_ : shutdown
+[24/03/2026 15:27:11] Commande envoyée au Client 0_ : Arret du serveur...
+[24/03/2026 15:27:11] Serveur arrête.
+[24/03/2026 15:27:11] Client 0_ est deconnecte.
+[27/03/2026 09:15:13] Serveur demarre, en attente de connexions sur le port 49900...
+[27/03/2026 09:17:17] Serveur demarre, en attente de connexions sur le port 49900...
+[27/03/2026 09:17:39] Client 0 est connecte depuis 127.0.0.1:59727
+[27/03/2026 09:17:57] Commande reçue de Client 0_ : ���� ����'������
+[27/03/2026 09:17:57] Commande envoyée au Client 0_ : Commande inconnue
+[27/03/2026 09:19:48] Commande reçue de Client 0_ : shutdown
+[27/03/2026 09:19:48] Commande envoyée au Client 0_ : Arret du serveur...
+[27/03/2026 09:19:48] Serveur arrête.
+[27/03/2026 09:19:48] Client 0_ est deconnecte.
+[27/03/2026 09:22:09] Serveur demarre, en attente de connexions sur le port 49900...
+[27/03/2026 09:23:43] Serveur demarre, en attente de connexions sur le port 49900...

@@ -1,0 +1,90 @@
+{
+  "relays": [
+    {
+      "name": "relais1_2",
+      "port": 1,  
+      "pin": 10    
+    },
+    {
+      "name": "relais3_4",
+      "port": 1,
+      "pin": 11
+    },
+    {
+      "name": "relais5",
+      "port": 1,
+      "pin": 12
+    },
+    {
+      "name": "relais6",
+      "port": 2,
+      "pin": 13
+    },
+    {
+      "name": "relais7",
+      "port": 1,
+      "pin": 14
+    },
+    {
+      "name": "relais8",
+      "port": 1,
+      "pin": 15
+    },
+{
+      "name": "relais9",
+      "port": 2,
+      "pin": 8
+    },
+{
+      "name": "relais10",
+      "port": 2,
+      "pin": 9
+    },
+
+{
+      "name": "relais11",
+      "port": 2,
+      "pin": 10
+    },
+{
+      "name": "relais12_13",
+      "port": 2,
+      "pin": 11
+    },
+
+{
+      "name": "relais14_15",
+      "port": 2,
+      "pin": 12
+    },
+{
+      "name": "relais16",
+      "port": 2,
+      "pin": 13
+    },
+{
+      "name": "relais17",
+      "port": 2,
+      "pin": 14
+    },
+{
+      "name": "relais18",
+      "port": 2,
+      "pin": 15
+    },
+
+
+{
+      "name": "relaisk1",
+      "port": 1,
+      "pin": 8
+    },
+{
+      "name": "relaisk2",
+      "port": 1,
+      "pin": 9
+    }
+
+    
+  ]
+}

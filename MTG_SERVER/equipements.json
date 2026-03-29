@@ -1,0 +1,43 @@
+{
+  
+  "power_supply": {
+    "mode_mesure":"SYST:LOCK ON",
+    "identification":"*IDN?",
+    "setvolt": "VOLT {value}",
+    "setcurrent": "CURR {value}",
+    "readvolt": "MEAS:VOLT?",
+    "readcurrent": "MEAS:CURR?",
+    "outputon": "OUTP ON",
+    "outputoff": "OUTP Off",
+    "set_high_volt":"VOLT:LIM:HIGH {value}",
+    "set_high_curr":"VOLT:CURR:HIGH {value}"
+    
+  },
+  "multimeter": {
+    "identification":"*IDN?",
+      "readvolt": "READ?",
+      "readcurrent": "READ?",
+      "setvolt":"V{value}",
+      "setcurrentdc":"CONF:CURR:DC {value}",
+      "setohms":"RES:RANG {value}",
+      "setfreq":"FREQ {value}",
+      "diode_test":"DIODE"
+  },
+  "Resistive_load": {
+      "identification":"*IDN?",
+      "readvolt": "MEAS:VOLT[:DC]?",
+      "read_max_volt": "MEAS:VOLT:MAX?",
+      "read_min_volt": "MEAS:VOLT:MIN?",
+      "readcurrent": "MEAS:CURR[:DC]?",
+      "read_max_curr": "MEAS:CURR:MAX?",
+      "read_min_curr": "MEAS:CURR:MIN?",
+      "readohms": "MEAS:RES[:DC]?",
+      "readcap": "MEAS:CAP?",
+      "read_discharg": "MEASure:DISChargingTime?",
+      "setvolt":"CURR:VON {value}",
+      "setcurr":"CURR:ILIM {value}",
+      "outputon": "INP:STAT 1",
+      "outputoff": "INP:STAT 0"
+  }
+}
+

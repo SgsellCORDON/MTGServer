@@ -1,0 +1,22 @@
+{
+    "equipements": [
+        {
+            "name": "EASP_2042",
+            "type": "power_supply",
+            "address": "COM4"
+        },
+        {
+            
+            "name": "DL3000",
+            "type": "Resistive_load",
+            "address": "USB0::0x1AB1::0x0E11::DL3B264500525::INSTR"
+        },
+        {
+            
+            "name": "RSDM3055",
+            "type": "multimeter",
+            "address": "USB0::0xF4EC::0x1201::SDM35HBQ802195::INSTR"
+        }
+
+    ]
+}
